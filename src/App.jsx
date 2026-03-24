@@ -1,4 +1,5 @@
 import "./App.css";
+import Bowler from "./Bowler";
 
 function App() {
   // most of the time we will use this
@@ -14,6 +15,8 @@ function App() {
   return (
     <>
       <h2>React + Vite</h2>
+      <Bowler></Bowler>
+
       <button onClick={handleClick}>Click me</button>
 
       {/* different type sometimes useful if we want to pass arguments  */}
